@@ -1,3 +1,4 @@
+**Live demo:** https://eventmgmt-riya-hnghagghgvgxbpfp.centralindia-01.azurewebsites.net
 # XYZ Events - Event Management System
 
 Individual capstone project for **Wipro COE - .NET Full Stack**. A full-stack platform that replaces Excel/e-mail based
